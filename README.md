@@ -1,2 +1,2 @@
 # DSA-CPP
-My Java solutions for Data Structures and Algorithms.
+My C++ solutions for Data Structures and Algorithms.
